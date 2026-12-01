@@ -1,0 +1,33 @@
+{
+  "name": "@raihnodev/cron-explain",
+  "version": "1.0.0",
+  "description": "Parser, explicador em portugues e calculo das proximas execucoes de expressoes cron. Sem dependencias.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "cron-explain": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test"
+  },
+  "keywords": ["cron", "crontab", "schedule", "explain", "parser", "typescript", "portugues"],
+  "author": "RaihNoDev",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RaihNoDev2/cron-explain.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
